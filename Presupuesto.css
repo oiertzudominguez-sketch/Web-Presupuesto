@@ -1,0 +1,53 @@
+body {
+    font-size: 17px;
+    background-image: url("imagen/volkswagen.jpg");
+    background-size: cover;
+    background-image: center;
+    background-repeat: no-repeat;
+
+}
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* 0.4 = 40% opacidad */
+    z-index: -1; /* queda detrás del contenido */
+}
+.cajas {
+    width: 100px;             /* tamaño de la imagen */
+    position: absolute;        /* para poder moverla libremente */
+    top: 45px;                 /* distancia desde arriba */
+    right: 440px;               /* distancia desde la derecha */
+    z-index: 10;
+
+}
+
+.recogida-extra {
+    display: block;
+    text-align: center;
+    text-align: center;
+    color: red;
+    font-size: 12px;
+
+}
+
+.container {
+    max-width: 500px;
+    margin-top: 50px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+h2 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+#resultado {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
